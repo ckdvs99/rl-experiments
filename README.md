@@ -95,4 +95,5 @@ notebook also runs unchanged in Google Colab.
 
 ## License
 
-MIT. See `LICENSE`.
+MIT for the code and the report text. See `LICENSE`. Figures 1 and 2 in the
+report belong to Ng and Russell's paper and are not covered by it.
